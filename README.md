@@ -19,3 +19,11 @@ Para solucionar este cuello de botella sin asignar culpas al desorden de los arc
 ## Aprendizajes
 Este desafío transformó mi enfoque. Aprendí que la limpieza de datos (Data Wrangling) no debe ser un esfuerzo artesanal y repetitivo, sino un proceso de ingeniería automatizado y auditable. El uso del Lenguaje M me demostró que entender el código detrás de la interfaz gráfica de Power Query te da el control total sobre la eficiencia de los modelos.
 
+
+
+---
+
+## Reflexión sobre Feedback Radicalmente Sincero
+En la primera entrega de este flujo, recibí observaciones muy directas que señalaban que, aunque el proceso funcionaba, el código M generado automáticamente por la interfaz visual creaba demasiados pasos redundantes (como cambiar el tipo de datos tres veces en la misma consulta), ralentizando la carga general.
+
+Recibir ese feedback al principio me frustró debido al tiempo invertido. Sin embargo, aplicando una mentalidad de crecimiento, entendí que la crítica no era hacia mí, sino hacia la optimización del producto. Volví al editor avanzado, limpié las líneas de código redundantes y unifiqué las transformaciones en menos pasos. El resultado fue un modelo muchísimo más profesional y veloz.
